@@ -1,0 +1,98 @@
+{
+  "Index": {
+    "title": "欢迎",
+    "description": "从这里开始构建您的项目。"
+  },
+  "Navbar": {
+    "home": "首页",
+    "companyFormations": "公司成立",
+    "insights": "见解",
+    "about": "关于",
+    "contactUs": "联系我们"
+  },
+  "Contact": {
+    "title": "联系我们",
+    "dubai": "迪拜: al muteena plot 346 rashidiya plaza tower office3A 0265",
+    "kuwait": "科威特: Sharq - Gravity Tower - 11层",
+    "email": "Info@globalbusinessgates.com",
+    "phone": "+965 96660301",
+    "getInTouch": "今天就联系我们"
+  },
+  "Landing": {
+    "startAnd": "开始并",
+    "growSmart": "智慧成长",
+    "freeConsultation": "免费咨询"
+  },
+  "Intro": {
+    "title": "全球商业之门",
+    "description": "在任何国家开展业务都需要了解当地法规并选择适当的法律结构。我们通过协助您成立公司并获得所有必要的执照和许可来简化这一过程，确保合规且高效的设置。"
+  },
+  "TrustedPartners": {
+    "tag": "信赖合作伙伴",
+    "title": "选择<red>正确的团队</red>"
+  },
+  "Testimonials": {
+    "tag": "客户评价",
+    "title": "客户<red>体验</red>，实力说话"
+  },
+  "WhoWeAre": {
+    "tag": "关于我们",
+    "title": "在<red>正确的地方</red>扩展。",
+    "learnMore": "了解更多",
+    "tab01": "专业指导，帮助您应对当地法规并建立合规的业务存在。",
+    "tab02": "从公司成立到全面运营就绪的全程综合支持。",
+    "tab03": "建立和扩展您业务的智慧路径。"
+  },
+  "OurValues": {
+    "tag": "我们的价值观",
+    "title": "我们倾听、<red>独立思考、</red>提供建议并采取行动",
+    "v1": {
+      "title": "诚信",
+      "desc": "我们在每次互动中坚守最高道德标准，确保工作中的透明度和信任。"
+    },
+    "v2": {
+      "title": "客户专注",
+      "desc": "我们将客户置于每个决策的核心，量身定制服务以满足其独特需求和目标。"
+    },
+    "v3": {
+      "title": "风险韧性",
+      "desc": "我们主动识别和管理风险，保护您的业务并确保长期稳定性。"
+    },
+    "v4": {
+      "title": "专业知识",
+      "desc": "我们的团队在法律、财务和监管领域拥有深厚的专业知识，应用于每个项目。"
+    }
+  },
+  "WhyUs": {
+    "tag": "为什么选择我们？",
+    "title": "您将了解什么",
+    "cycle1": "成就赢家",
+    "cycle2": "创造成功",
+    "cycle3": "推动增长",
+    "cycle4": "令您脱颖而出",
+    "subtitle": "我们就是这么透明。没有噱头。",
+    "scheduleCall": "预约通话"
+  },
+  "Services": {
+    "tag": "服务",
+    "title": "覆盖 <br></br> <global>全球</global> 服务的全方位光谱",
+    "items": {
+      "s1": {
+        "title": "在阿联酋成立公司",
+        "desc": "就在阿联酋选择和建立企业理想法律结构提供专家指导。"
+      },
+      "s2": {
+        "title": "在科威特成立公司",
+        "desc": "简化在科威特获得所有必要商业执照和运营许可的过程。"
+      },
+      "s3": {
+        "title": "在沙特阿拉伯成立公司",
+        "desc": "协助在沙特阿拉伯进行公司设立和财务安排。"
+      },
+      "s4": {
+        "title": "在巴林成立公司",
+        "desc": "就巴林市场准入和业务增长战略提供专业建议。"
+      }
+    }
+  }
+}

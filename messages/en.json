@@ -1,0 +1,98 @@
+{
+  "Index": {
+    "title": "Welcome",
+    "description": "Start building your project here."
+  },
+  "Navbar": {
+    "home": "Home",
+    "companyFormations": "Company Formations",
+    "insights": "Insights",
+    "about": "About",
+    "contactUs": "Contact Us"
+  },
+  "Contact": {
+    "title": "Contact Us",
+    "dubai": "Dubai: al muteena plot 346 rashidiya plaza tower office3A 0265",
+    "kuwait": "Kuwait: Sharq - Gravity Tower - floor 11",
+    "email": "Info@globalbusinessgates.com",
+    "phone": "+965 96660301",
+    "getInTouch": "Get in Touch Today"
+  },
+  "Landing": {
+    "startAnd": "Start and",
+    "growSmart": "Grow Smart",
+    "freeConsultation": "Free Consultation"
+  },
+  "Intro": {
+    "title": "Global Business Gates",
+    "description": "Starting a business in any country requires understanding local regulations and choosing the appropriate legal structure. We simplify this process by assisting you in establishing your company and obtaining all necessary licenses and permits, ensuring a compliant and efficient setup."
+  },
+  "TrustedPartners": {
+    "tag": "Trusted Partners",
+    "title": "Choosing <red>The Right Team</red>"
+  },
+  "Testimonials": {
+    "tag": "Testimonials",
+    "title": "Client <red>Experiences</red> That Speak for Themselves"
+  },
+  "WhoWeAre": {
+    "tag": "Who We Are",
+    "title": "Expand in the <red>Right Place</red>.",
+    "learnMore": "Learn More",
+    "tab01": "Expert guidance on navigating local regulations and establishing a compliant business presence.",
+    "tab02": "Comprehensive support from company formation through to full operational readiness.",
+    "tab03": "The smart path to establishing and expanding your business."
+  },
+  "OurValues": {
+    "tag": "Our Values",
+    "title": "We Listen, <red>Think Independently,</red> Advise & Take Action",
+    "v1": {
+      "title": "Integrity",
+      "desc": "We uphold the highest ethical standards in every interaction, ensuring transparency and trust in our work."
+    },
+    "v2": {
+      "title": "Client Focus",
+      "desc": "We put clients at the center of every decision, tailoring our services to meet their unique needs and goals."
+    },
+    "v3": {
+      "title": "Risk Resilience",
+      "desc": "We identify and navigate risks proactively, protecting your business and ensuring long-term stability."
+    },
+    "v4": {
+      "title": "Expertise",
+      "desc": "Our team brings deep domain knowledge across legal, financial, and regulatory fields to every engagement."
+    }
+  },
+  "WhyUs": {
+    "tag": "Why Us?",
+    "title": "You'll Know What",
+    "cycle1": "Builds Winners",
+    "cycle2": "Creates Success",
+    "cycle3": "Drives Growth",
+    "cycle4": "Sets You Apart",
+    "subtitle": "We are Transparent Like that. No Gimmicks.",
+    "scheduleCall": "Schedule a Call"
+  },
+  "Services": {
+    "tag": "Services",
+    "title": "Covering the Full Spectrum of <br></br> <global>Global</global> Services",
+    "items": {
+      "s1": {
+        "title": "Company Formation in UAE",
+        "desc": "Expert guidance on selecting and establishing the ideal legal structure for your business in the UAE."
+      },
+      "s2": {
+        "title": "Company Formation in Kuwait",
+        "desc": "Streamlining the process of obtaining all necessary commercial licenses and operational permits in Kuwait."
+      },
+      "s3": {
+        "title": "Company Formation in Saudi Arabia",
+        "desc": "Assisting in corporate setup and financial establishment with leading institutions in Saudi Arabia."
+      },
+      "s4": {
+        "title": "Company Formation in Bahrain",
+        "desc": "Professional advice on market entry, local regulations, and business growth strategies in Bahrain."
+      }
+    }
+  }
+}

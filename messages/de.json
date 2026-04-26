@@ -1,0 +1,98 @@
+{
+  "Index": {
+    "title": "Willkommen",
+    "description": "Beginnen Sie hier mit dem Bau Ihres Projekts."
+  },
+  "Navbar": {
+    "home": "Startseite",
+    "companyFormations": "Unternehmensgründungen",
+    "insights": "Einblicke",
+    "about": "Über uns",
+    "contactUs": "Kontaktieren Sie uns"
+  },
+  "Contact": {
+    "title": "Kontaktieren Sie uns",
+    "dubai": "Dubai: al muteena plot 346 rashidiya plaza tower office3A 0265",
+    "kuwait": "Kuwait: Sharq - Gravity Tower - Etage 11",
+    "email": "Info@globalbusinessgates.com",
+    "phone": "+965 96660301",
+    "getInTouch": "Nehmen Sie noch heute Kontakt auf"
+  },
+  "Landing": {
+    "startAnd": "Beginnen und",
+    "growSmart": "Intelligent Wachsen",
+    "freeConsultation": "Kostenlose Beratung"
+  },
+  "Intro": {
+    "title": "Global Business Gates",
+    "description": "Die Gründung eines Unternehmens in einem beliebigen Land erfordert das Verständnis der lokalen Vorschriften und die Wahl der geeigneten Rechtsform. Wir vereinfachen diesen Prozess, indem wir Sie bei der Gründung Ihres Unternehmens und der Einholung aller erforderlichen Lizenzen und Genehmigungen unterstützen."
+  },
+  "TrustedPartners": {
+    "tag": "Vertrauenspartner",
+    "title": "Das <red>richtige Team</red> wählen"
+  },
+  "Testimonials": {
+    "tag": "Referenzen",
+    "title": "Kunden<red>erfahrungen</red>, die für sich sprechen"
+  },
+  "WhoWeAre": {
+    "tag": "Wer wir sind",
+    "title": "Expandieren am <red>richtigen Ort</red>.",
+    "learnMore": "Mehr erfahren",
+    "tab01": "Fachkundige Beratung bei der Navigation durch lokale Vorschriften und dem Aufbau einer konformen Geschäftspräsenz.",
+    "tab02": "Umfassende Unterstützung von der Unternehmensgründung bis zur vollständigen Betriebsbereitschaft.",
+    "tab03": "Der clevere Weg zur Gründung und Expansion Ihres Unternehmens."
+  },
+  "OurValues": {
+    "tag": "Unsere Werte",
+    "title": "Wir hören zu, <red>denken unabhängig,</red> beraten und handeln",
+    "v1": {
+      "title": "Integrität",
+      "desc": "Wir wahren höchste ethische Standards in jeder Interaktion und gewährleisten Transparenz und Vertrauen in unserer Arbeit."
+    },
+    "v2": {
+      "title": "Kundenfokus",
+      "desc": "Wir stellen den Kunden in den Mittelpunkt jeder Entscheidung und passen unsere Dienstleistungen an ihre individuellen Bedürfnisse an."
+    },
+    "v3": {
+      "title": "Risikobelastbarkeit",
+      "desc": "Wir erkennen und bewältigen Risiken proaktiv, schützen Ihr Unternehmen und sichern langfristige Stabilität."
+    },
+    "v4": {
+      "title": "Fachkompetenz",
+      "desc": "Unser Team bringt tiefes Fachwissen in rechtlichen, finanziellen und regulatorischen Bereichen in jedes Engagement ein."
+    }
+  },
+  "WhyUs": {
+    "tag": "Warum wir?",
+    "title": "Sie werden wissen, was",
+    "cycle1": "Gewinner schafft",
+    "cycle2": "Erfolg erzeugt",
+    "cycle3": "Wachstum antreibt",
+    "cycle4": "Sie hervorhebt",
+    "subtitle": "Wir sind so transparent. Keine Tricks.",
+    "scheduleCall": "Gespräch vereinbaren"
+  },
+  "Services": {
+    "tag": "Dienstleistungen",
+    "title": "Abdeckung des gesamten Spektrums <br></br> <global>Globaler</global> Dienstleistungen",
+    "items": {
+      "s1": {
+        "title": "Unternehmensgründung in den VAE",
+        "desc": "Fachkundige Beratung bei der Auswahl der idealen Rechtsform für Ihr Unternehmen in den Vereinigten Arabischen Emiraten."
+      },
+      "s2": {
+        "title": "Unternehmensgründung in Kuwait",
+        "desc": "Vereinfachung des Prozesses zur Erlangung aller erforderlichen Lizenzen und Genehmigungen in Kuwait."
+      },
+      "s3": {
+        "title": "Unternehmensgründung in Saudi-Arabien",
+        "desc": "Unterstützung bei der Unternehmensgründung und finanziellen Einrichtung in Saudi-Arabien."
+      },
+      "s4": {
+        "title": "Unternehmensgründung in Bahrain",
+        "desc": "Professionelle Beratung zu Markteintritt und Wachstumsstrategien in Bahrain."
+      }
+    }
+  }
+}

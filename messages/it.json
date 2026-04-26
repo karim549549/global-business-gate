@@ -1,0 +1,98 @@
+{
+  "Index": {
+    "title": "Benvenuto",
+    "description": "Inizia a costruire il tuo progetto qui."
+  },
+  "Navbar": {
+    "home": "Home",
+    "companyFormations": "Formazione Aziendale",
+    "insights": "Approfondimenti",
+    "about": "Chi siamo",
+    "contactUs": "Contattaci"
+  },
+  "Contact": {
+    "title": "Contattaci",
+    "dubai": "Dubai: al muteena plot 346 rashidiya plaza tower office3A 0265",
+    "kuwait": "Kuwait: Sharq - Gravity Tower - piano 11",
+    "email": "Info@globalbusinessgates.com",
+    "phone": "+965 96660301",
+    "getInTouch": "Mettiti in contatto oggi"
+  },
+  "Landing": {
+    "startAnd": "Inizia e",
+    "growSmart": "Cresci Intelligente",
+    "freeConsultation": "Consulenza Gratuita"
+  },
+  "Intro": {
+    "title": "Global Business Gates",
+    "description": "Avviare un'attività in qualsiasi paese richiede la comprensione delle normative locali e la scelta della struttura legale appropriata. Semplifichiamo questo processo assistendovi nella costituzione della vostra società e nell'ottenimento di tutte le licenze e i permessi necessari."
+  },
+  "TrustedPartners": {
+    "tag": "Partner fidati",
+    "title": "Scegliere <red>il team giusto</red>"
+  },
+  "Testimonials": {
+    "tag": "Testimonianze",
+    "title": "<red>Esperienze</red> dei Clienti Che Parlano da Sole"
+  },
+  "WhoWeAre": {
+    "tag": "Chi siamo",
+    "title": "Espanditi nel <red>posto giusto</red>.",
+    "learnMore": "Scopri di più",
+    "tab01": "Guida esperta per navigare le normative locali e stabilire una presenza aziendale conforme.",
+    "tab02": "Supporto completo dalla costituzione dell'impresa fino alla piena operatività.",
+    "tab03": "Il percorso intelligente per stabilire ed espandere la vostra attività."
+  },
+  "OurValues": {
+    "tag": "I Nostri Valori",
+    "title": "Ascoltiamo, <red>Pensiamo Indipendentemente,</red> Consigliamo & Agiamo",
+    "v1": {
+      "title": "Integrità",
+      "desc": "Rispettiamo i più alti standard etici in ogni interazione, garantendo trasparenza e fiducia nel nostro lavoro."
+    },
+    "v2": {
+      "title": "Focus sul Cliente",
+      "desc": "Mettiamo i clienti al centro di ogni decisione, adattando i nostri servizi alle loro esigenze e obiettivi unici."
+    },
+    "v3": {
+      "title": "Resilienza ai Rischi",
+      "desc": "Identifichiamo e gestiamo i rischi in modo proattivo, proteggendo la vostra azienda e garantendo la stabilità a lungo termine."
+    },
+    "v4": {
+      "title": "Competenza",
+      "desc": "Il nostro team apporta una profonda conoscenza in ambito legale, finanziario e normativo ad ogni incarico."
+    }
+  },
+  "WhyUs": {
+    "tag": "Perché noi?",
+    "title": "Saprete cosa",
+    "cycle1": "Crea Vincitori",
+    "cycle2": "Genera Successo",
+    "cycle3": "Guida la Crescita",
+    "cycle4": "Vi Distingue",
+    "subtitle": "Siamo trasparenti così. Nessun trucco.",
+    "scheduleCall": "Pianifica una chiamata"
+  },
+  "Services": {
+    "tag": "Servizi",
+    "title": "Coprendo l'intero spettro dei <br></br> Servizi <global>Globali</global>",
+    "items": {
+      "s1": {
+        "title": "Costituzione societaria negli EAU",
+        "desc": "Guida esperta sulla struttura legale ideale per la vostra attività negli Emirati Arabi Uniti."
+      },
+      "s2": {
+        "title": "Costituzione societaria in Kuwait",
+        "desc": "Semplificazione del processo per ottenere tutte le licenze e i permessi operativi in Kuwait."
+      },
+      "s3": {
+        "title": "Costituzione societaria in Arabia Saudita",
+        "desc": "Assistenza nella costituzione aziendale e nella configurazione finanziaria in Arabia Saudita."
+      },
+      "s4": {
+        "title": "Costituzione societaria in Bahrain",
+        "desc": "Consulenza professionale sull'ingresso nel mercato e le strategie di crescita in Bahrain."
+      }
+    }
+  }
+}

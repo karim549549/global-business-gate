@@ -1,0 +1,98 @@
+{
+  "Index": {
+    "title": "Bienvenue",
+    "description": "Commencez à construire votre projet ici."
+  },
+  "Navbar": {
+    "home": "Accueil",
+    "companyFormations": "Création d'entreprises",
+    "insights": "Aperçus",
+    "about": "À propos",
+    "contactUs": "Contactez-nous"
+  },
+  "Contact": {
+    "title": "Contactez-nous",
+    "dubai": "Dubaï : al muteena plot 346 rashidiya plaza tower office3A 0265",
+    "kuwait": "Koweït : Sharq - Gravity Tower - étage 11",
+    "email": "Info@globalbusinessgates.com",
+    "phone": "+965 96660301",
+    "getInTouch": "Contactez-nous dès aujourd'hui"
+  },
+  "Landing": {
+    "startAnd": "Commencez et",
+    "growSmart": "Grandissez Intelligemment",
+    "freeConsultation": "Consultation Gratuite"
+  },
+  "Intro": {
+    "title": "Global Business Gates",
+    "description": "Démarrer une entreprise dans n'importe quel pays nécessite de comprendre les réglementations locales et de choisir la structure juridique appropriée. Nous simplifions ce processus en vous aidant à créer votre entreprise et à obtenir toutes les licences et permis nécessaires."
+  },
+  "TrustedPartners": {
+    "tag": "Partenaires de confiance",
+    "title": "Choisir <red>la bonne équipe</red>"
+  },
+  "Testimonials": {
+    "tag": "Témoignages",
+    "title": "<red>Expériences</red> Clients Qui Parlent d'Elles-Mêmes"
+  },
+  "WhoWeAre": {
+    "tag": "Qui sommes-nous",
+    "title": "Développez-vous au <red>bon endroit</red>.",
+    "learnMore": "En savoir plus",
+    "tab01": "Conseils d'experts pour naviguer dans les réglementations locales et établir une présence commerciale conforme.",
+    "tab02": "Soutien complet de la création d'entreprise jusqu'à la pleine opérationnalité.",
+    "tab03": "La voie intelligente pour créer et développer votre entreprise."
+  },
+  "OurValues": {
+    "tag": "Nos Valeurs",
+    "title": "Nous Écoutons, <red>Pensons Indépendamment,</red> Conseillons & Agissons",
+    "v1": {
+      "title": "Intégrité",
+      "desc": "Nous respectons les normes éthiques les plus élevées dans chaque interaction, garantissant transparence et confiance dans notre travail."
+    },
+    "v2": {
+      "title": "Focus Client",
+      "desc": "Nous plaçons les clients au centre de chaque décision, adaptant nos services à leurs besoins et objectifs uniques."
+    },
+    "v3": {
+      "title": "Résilience aux Risques",
+      "desc": "Nous identifions et gérons les risques de manière proactive, protégeant votre entreprise et assurant sa stabilité à long terme."
+    },
+    "v4": {
+      "title": "Expertise",
+      "desc": "Notre équipe apporte une connaissance approfondie dans les domaines juridiques, financiers et réglementaires à chaque engagement."
+    }
+  },
+  "WhyUs": {
+    "tag": "Pourquoi nous ?",
+    "title": "Vous saurez ce qui",
+    "cycle1": "Forge les Gagnants",
+    "cycle2": "Crée le Succès",
+    "cycle3": "Stimule la Croissance",
+    "cycle4": "Vous Démarque",
+    "subtitle": "Nous sommes transparents comme ça. Sans artifices.",
+    "scheduleCall": "Planifier un appel"
+  },
+  "Services": {
+    "tag": "Services",
+    "title": "Couvrant le plein spectre des <br></br> Services <global>Mondiaux</global>",
+    "items": {
+      "s1": {
+        "title": "Création d'entreprise aux EAU",
+        "desc": "Conseils d'experts sur le choix de la structure juridique idéale pour votre entreprise aux Émirats arabes unis."
+      },
+      "s2": {
+        "title": "Création d'entreprise au Koweït",
+        "desc": "Simplification du processus d'obtention de toutes les licences et permis nécessaires au Koweït."
+      },
+      "s3": {
+        "title": "Création d'entreprise en Arabie Saoudite",
+        "desc": "Assistance à la création d'entreprise et à la mise en place financière en Arabie Saoudite."
+      },
+      "s4": {
+        "title": "Création d'entreprise à Bahreïn",
+        "desc": "Conseils professionnels sur l'entrée sur le marché et les stratégies de croissance à Bahreïn."
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "Index": {
+    "title": "Welkom",
+    "description": "Begin hier met het bouwen van je project."
+  },
+  "Navbar": {
+    "home": "Home",
+    "companyFormations": "Bedrijfsformaties",
+    "insights": "Inzichten",
+    "about": "Over ons",
+    "contactUs": "Neem contact op"
+  },
+  "Contact": {
+    "title": "Neem contact op",
+    "dubai": "Dubai: al muteena plot 346 rashidiya plaza tower office3A 0265",
+    "kuwait": "Koeweit: Sharq - Gravity Tower - verdieping 11",
+    "email": "Info@globalbusinessgates.com",
+    "phone": "+965 96660301",
+    "getInTouch": "Neem vandaag nog contact op"
+  },
+  "Landing": {
+    "startAnd": "Begin en",
+    "growSmart": "Groeid Slim",
+    "freeConsultation": "Gratis Consultatie"
+  },
+  "Intro": {
+    "title": "Global Business Gates",
+    "description": "Het starten van een bedrijf in welk land dan ook vereist begrip van lokale regelgeving en het kiezen van de juiste juridische structuur. Wij vereenvoudigen dit proces door u te helpen bij het oprichten van uw bedrijf en het verkrijgen van alle benodigde licenties en vergunningen."
+  },
+  "TrustedPartners": {
+    "tag": "Vertrouwde partners",
+    "title": "Het <red>juiste team</red> kiezen"
+  },
+  "Testimonials": {
+    "tag": "Getuigenissen",
+    "title": "Klant<red>ervaringen</red> Die Voor Zich Spreken"
+  },
+  "WhoWeAre": {
+    "tag": "Wie we zijn",
+    "title": "Uitbreiden op de <red>juiste plek</red>.",
+    "learnMore": "Meer weten",
+    "tab01": "Deskundige begeleiding bij het navigeren door lokale regelgeving en het opbouwen van een conforme bedrijfsaanwezigheid.",
+    "tab02": "Uitgebreide ondersteuning van bedrijfsoprichting tot volledige operationele gereedheid.",
+    "tab03": "De slimme weg naar het opzetten en uitbreiden van uw bedrijf."
+  },
+  "OurValues": {
+    "tag": "Onze Waarden",
+    "title": "Wij Luisteren, <red>Denken Onafhankelijk,</red> Adviseren & Handelen",
+    "v1": {
+      "title": "Integriteit",
+      "desc": "Wij handhaven de hoogste ethische normen in elke interactie en zorgen voor transparantie en vertrouwen in ons werk."
+    },
+    "v2": {
+      "title": "Klantgerichtheid",
+      "desc": "Wij stellen klanten centraal in elke beslissing en stemmen onze diensten af op hun unieke behoeften en doelen."
+    },
+    "v3": {
+      "title": "Risicobestendigheid",
+      "desc": "Wij identificeren en beheren risico's proactief, beschermen uw bedrijf en zorgen voor stabiliteit op de lange termijn."
+    },
+    "v4": {
+      "title": "Expertise",
+      "desc": "Ons team brengt diepgaande kennis op juridisch, financieel en regelgevend gebied in bij elke samenwerking."
+    }
+  },
+  "WhyUs": {
+    "tag": "Waarom wij?",
+    "title": "U zult weten wat",
+    "cycle1": "Winnaars Maakt",
+    "cycle2": "Succes Creëert",
+    "cycle3": "Groei Stimuleert",
+    "cycle4": "U Onderscheidt",
+    "subtitle": "Wij zijn zo transparant. Geen trucs.",
+    "scheduleCall": "Gesprek inplannen"
+  },
+  "Services": {
+    "tag": "Diensten",
+    "title": "Het volledige spectrum van <br></br> <global>Wereldwijde</global> diensten bestrijken",
+    "items": {
+      "s1": {
+        "title": "Bedrijfsoprichting in VAE",
+        "desc": "Deskundige begeleiding bij de ideale juridische structuur voor uw bedrijf in de Verenigde Arabische Emiraten."
+      },
+      "s2": {
+        "title": "Bedrijfsoprichting in Koeweit",
+        "desc": "Stroomlijnen van het verkrijgen van alle licenties en vergunningen in Koeweit."
+      },
+      "s3": {
+        "title": "Bedrijfsoprichting in Saudi-Arabië",
+        "desc": "Assisteren bij bedrijfsoprichting en financiële inrichting in Saudi-Arabië."
+      },
+      "s4": {
+        "title": "Bedrijfsoprichting in Bahrein",
+        "desc": "Professioneel advies over markttoegang en groeistrategieën in Bahrein."
+      }
+    }
+  }
+}
