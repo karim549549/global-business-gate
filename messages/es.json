@@ -29,7 +29,11 @@
   },
   "TrustedPartners": {
     "tag": "Socios de confianza",
-    "title": "Eligiendo <red>el equipo correcto</red>"
+    "title": "Eligiendo <red>el equipo correcto</red>",
+    "cardTag": "Socio de confianza",
+    "cardTitle": "Socios",
+    "cardDesc": "Le ayudamos a alcanzar su visión y cultivar la confianza y tranquilidad a lo largo de su trayectoria financiera.",
+    "freeConsultation": "Consulta gratuita"
   },
   "Testimonials": {
     "tag": "Testimonios",

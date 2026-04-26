@@ -29,7 +29,11 @@
   },
   "TrustedPartners": {
     "tag": "Partenaires de confiance",
-    "title": "Choisir <red>la bonne équipe</red>"
+    "title": "Choisir <red>la bonne équipe</red>",
+    "cardTag": "Partenaire de confiance",
+    "cardTitle": "Partenaires",
+    "cardDesc": "Nous vous aidons à réaliser votre vision et à cultiver la confiance et la tranquillité d'esprit tout au long de votre parcours financier.",
+    "freeConsultation": "Consultation gratuite"
   },
   "Testimonials": {
     "tag": "Témoignages",

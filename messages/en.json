@@ -29,7 +29,11 @@
   },
   "TrustedPartners": {
     "tag": "Trusted Partners",
-    "title": "Choosing <red>The Right Team</red>"
+    "title": "Choosing <red>The Right Team</red>",
+    "cardTag": "Trusted Partner",
+    "cardTitle": "Partners",
+    "cardDesc": "We help you achieve your vision and cultivate confidence and peace of mind across your financial journey.",
+    "freeConsultation": "Free Consultation"
   },
   "Testimonials": {
     "tag": "Testimonials",

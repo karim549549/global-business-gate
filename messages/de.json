@@ -29,7 +29,11 @@
   },
   "TrustedPartners": {
     "tag": "Vertrauenspartner",
-    "title": "Das <red>richtige Team</red> wählen"
+    "title": "Das <red>richtige Team</red> wählen",
+    "cardTag": "Vertrauenswürdiger Partner",
+    "cardTitle": "Partner",
+    "cardDesc": "Wir helfen Ihnen, Ihre Vision zu verwirklichen und Vertrauen sowie Sicherheit auf Ihrer finanziellen Reise aufzubauen.",
+    "freeConsultation": "Kostenlose Beratung"
   },
   "Testimonials": {
     "tag": "Referenzen",

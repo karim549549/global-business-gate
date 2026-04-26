@@ -29,7 +29,11 @@
   },
   "TrustedPartners": {
     "tag": "Partner fidati",
-    "title": "Scegliere <red>il team giusto</red>"
+    "title": "Scegliere <red>il team giusto</red>",
+    "cardTag": "Partner fidato",
+    "cardTitle": "Partner",
+    "cardDesc": "Vi aiutiamo a realizzare la vostra visione e a coltivare fiducia e serenità lungo il vostro percorso finanziario.",
+    "freeConsultation": "Consulenza gratuita"
   },
   "Testimonials": {
     "tag": "Testimonianze",

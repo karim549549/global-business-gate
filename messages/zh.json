@@ -29,7 +29,11 @@
   },
   "TrustedPartners": {
     "tag": "信赖合作伙伴",
-    "title": "选择<red>正确的团队</red>"
+    "title": "选择<red>正确的团队</red>",
+    "cardTag": "信赖合作伙伴",
+    "cardTitle": "合作伙伴",
+    "cardDesc": "我们帮助您实现愿景，在您的财务旅程中培养信心与平静。",
+    "freeConsultation": "免费咨询"
   },
   "Testimonials": {
     "tag": "客户评价",

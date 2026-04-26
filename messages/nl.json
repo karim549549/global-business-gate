@@ -29,7 +29,11 @@
   },
   "TrustedPartners": {
     "tag": "Vertrouwde partners",
-    "title": "Het <red>juiste team</red> kiezen"
+    "title": "Het <red>juiste team</red> kiezen",
+    "cardTag": "Vertrouwde partner",
+    "cardTitle": "Partners",
+    "cardDesc": "Wij helpen u uw visie te verwezenlijken en vertrouwen en gemoedsrust op uw financiële reis op te bouwen.",
+    "freeConsultation": "Gratis consultatie"
   },
   "Testimonials": {
     "tag": "Getuigenissen",

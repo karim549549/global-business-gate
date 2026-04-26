@@ -32,8 +32,10 @@ function TypewriterText({ texts }: { texts: string[] }) {
       if (displayed.length > 0) {
         t = setTimeout(() => setDisplayed(displayed.slice(0, -1)), 45);
       } else {
-        setIndex((i) => (i + 1) % texts.length);
-        setPhase("typing");
+        t = setTimeout(() => {
+          setIndex((i) => (i + 1) % texts.length);
+          setPhase("typing");
+        }, 0);
       }
     }
 
